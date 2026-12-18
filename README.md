@@ -1,5 +1,7 @@
 # trendyol-hepsiburada-php
 
+[![test](https://github.com/muhafiz01/trendyol-hepsiburada-php/actions/workflows/test.yml/badge.svg)](https://github.com/muhafiz01/trendyol-hepsiburada-php/actions/workflows/test.yml)
+
 Trendyol ve Hepsiburada API'leri için bağımlılıksız PHP kütüphanesi: ürün listeleme, stok ve fiyat güncelleme, sipariş çekme.
 
 *Dependency-free PHP client for the Trendyol and Hepsiburada marketplace APIs. [English below](#english).*
